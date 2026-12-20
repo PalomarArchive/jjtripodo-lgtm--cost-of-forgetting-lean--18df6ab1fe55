@@ -1,0 +1,55 @@
+version: "v0.4"
+project:
+  name: "The Cost of Forgetting: finite-horizon converses for exact reset"
+  authors: ["John Tripodo"]
+  responsible_maintainers: ["John Tripodo"]
+  license: "Apache-2.0"
+  description: >-
+    How much memory must a process have if it retains a balanced sign until the step before exact reset?
+    For a finite stationary Markov chain resetting every initial state to its stationary law at step m,
+    the stationary entropy in nats is at least m C(v). For a finite unital trace-preserving quantum
+    channel resetting every density matrix to I/d, twice the natural logarithm of d is at least m C(v).
+    In each case v is the squared norm of the sign evolved backwards by m−1 steps.
+    The common function C is the lower convex envelope of the binary information cost evaluated at the fourth root of v.
+classification:
+  arxiv: ["cs.IT", "quant-ph", "math.PR"]
+  msc2020: ["94A17", "60J10", "81P45"]
+sources:
+  - title: "The Cost of Forgetting: Sharp Memory Rates for Exact Reset"
+    authors: ["John Tripodo"]
+    type: paper
+    relationship: formalizes
+    note: "December 2026 companion manuscript, SHA-256 aa76f38f09ffb93b8d2f7f2cdc99e186e3d8b92fe9125ecb1639039a0a938dac. Only the two finite converse inequalities are compared."
+related_formalizations:
+  - id: "https://github.com/teorth/pfr/tree/54dc86a9c2eb28daf5b9f7593205cdc12345f27c"
+    relationship: builds-on
+    note: "Finite entropy infrastructure. See NOTICE and THIRD_PARTY_LICENSES."
+  - id: "https://github.com/jjtripodo-lgtm/platypus-v2-lean"
+    relationship: builds-on
+    note: "The proof uses modules from the Platypus entropy development. The exact incorporated files are included here."
+status:
+  scope: "Finite stationary classical chains and tracial quantum channels with full reset. The quantum sign is a traceless Hermitian involution."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: agent
+      framework: "AI-directed proof development and Lean formalization under author direction"
+      tool_setup: "Lean 4.36.0 and pinned Mathlib. Codex assisted with packaging and Claude performed a separate audit."
+  notes: "Primarily AI-generated mathematical text and proofs. No human proof verification is claimed."
+review:
+  status: agent-reviewed
+  notes: "Claude independently checked the manuscript and replayed the build and sandboxed Comparator on the parent commit 9a810783d4a4fc174247c7d4e8a22d1b2e1dca7d. The proof modules and compared files are unchanged."
+fidelity:
+  divergences: "Matching constructions are written proofs only. No nontracial extension or equivalence with measured-only reset is claimed. The two intended Challenge placeholders are excluded from the solution proof count."
+alignment:
+  statements:
+    - source: "Finite classical stationary entropy converse"
+      lean: ForgettingClassicalConcreteConverse.classical_full_reset_bound
+      module: ForgettingClassicalConcreteConverse
+      status: proved
+    - source: "Finite tracial quantum physical memory converse"
+      lean: ForgettingQuantum.PhysicalRate.quantum_tracial_density_reset_bound
+      module: ForgettingQuantumPhysicalRate
+      status: proved
