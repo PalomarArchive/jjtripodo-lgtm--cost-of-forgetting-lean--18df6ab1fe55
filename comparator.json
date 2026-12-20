@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ForgettingClassicalConcreteConverse.classical_full_reset_bound",
+    "ForgettingQuantum.PhysicalRate.quantum_tracial_density_reset_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

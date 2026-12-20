@@ -1,0 +1,7 @@
+The Cost of Forgetting
+Author: John Tripodo
+
+The proof library includes vendored modules from the Polynomial Freiman–Ruzsa
+formalization (https://github.com/teorth/pfr, commit
+54dc86a9c2eb28daf5b9f7593205cdc12345f27c) and the Platypus entropy development.
+Source notices and license texts are preserved under THIRD_PARTY_LICENSES.

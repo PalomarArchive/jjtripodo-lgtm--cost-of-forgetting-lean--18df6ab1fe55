@@ -1,0 +1,5 @@
+import ForgettingClassicalConcreteConverse
+import ForgettingQuantumPhysicalRate
+
+#print axioms ForgettingClassicalConcreteConverse.classical_full_reset_bound
+#print axioms ForgettingQuantum.PhysicalRate.quantum_tracial_density_reset_bound

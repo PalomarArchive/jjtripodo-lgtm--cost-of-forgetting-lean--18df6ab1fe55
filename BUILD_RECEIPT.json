@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "toolchain": "Lean 4.36.0",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "command": "lake --wfail build",
+  "environment": "fresh project build and configuration directories; exact verified dependency Git checkouts with pinned build caches; resumed in the same clean checkout after a local resource guard stopped the final Verify module",
+  "exit_code": 0,
+  "jobs": 6743,
+  "wall_seconds": 494,
+  "successful_resume_seconds": 8,
+  "initial_resource_guard_log_sha256": "ccc667ae3f8077cf0c80b8c2c0220fab79dba0e68ab47012a348eea8abf4e050",
+  "proof_modules": 187,
+  "log_sha256": "d20fbde50ef2f0b78b2bfa6b5a90c984fbf32d7817aefb203bb1817cc7f6eb7a",
+  "log_bytes": 87041,
+  "headlines": {
+    "ForgettingClassicalConcreteConverse.classical_full_reset_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ForgettingQuantum.PhysicalRate.quantum_tracial_density_reset_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}
